@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Niakalé Diakité</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+
+<body class="containner">
+
+    <div class="nav-buttons">
+        <button id="btnToIndex"><i class="fa fa-home"></i> Retour à l'Accueil</button>
+        <button id="btnTelecharger"><i class="fa fa-download"></i> Télécharger CV PDF</button>
+    </div>
+
+    <div class="cv-container" id="cv">
+
+        <div class="left-column">
+
+            <div class="profile-header" id="header">
+                <div class="profile-image">
+                    <img src="img/image1.jpg" alt="Niakalé Diakité">
+                </div>
+                <div class="name-header">
+                    <h1>Niakalé Diakité</h1>
+                    <p class="job-title">Technico-Commerciale IT </p>
+                </div>
+            </div>
+
+            <div class="section-left">
+                <div class="section-title-left">
+                    <span class="icon-circle"><i class="fa fa-address-card"></i></span>
+                    <h3>CONTACT</h3>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fa fa-phone"></i> <span>75 79 40 44</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa fa-map-marker-alt"></i> <span>Bacodjicoroni-aci, Mali</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa fa-envelope"></i> <span>diakitetenin99@gmail.com</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-left education-bg" id="education">
+                <div class="section-title-left">
+                    <span class="icon-circle"><i class="fa fa-graduation-cap"></i></span>
+                    <h3>FORMATION</h3>
+                </div>
+                <div class="education-content">
+                    <h4>ESGIC</h4>
+                    <div class="edu-item">
+                        <p class="degree">Master 1 Informatique de Gestion</p>
+                        <p class="year">2024 - 2025</p>
+                    </div>
+                    <div class="edu-item">
+                        <p class="degree">Licence Informatique de Gestion</p>
+                        <p class="year">2023 - 2024</p>
+                    </div>
+                    <div class="edu-item">
+                        <p class="degree">DUT Informatique de Gestion</p>
+                        <p class="year">2022 - 2023</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-left">
+                <div class="section-title-left">
+                    <span class="icon-circle"><i class="fa fa-globe"></i></span>
+                    <h3>LANGUES</h3>
+                </div>
+                <ul class="simple-list">
+                    <li>Français (Courant)</li>
+                    <li>Bambara (Maternel)</li>
+                    <li>Anglais (Débutant)</li>
+                </ul>
+            </div>
+
+            <div class="section-left">
+                <div class="section-title-left">
+                    <span class="icon-circle"><i class="fa fa-heart"></i></span>
+                    <h3>LOISIRS</h3>
+                </div>
+                <ul class="simple-list">
+                    <li>Lecture & Écoute de récits</li>
+                    <li>Cuisine</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="right-column">
+
+            <div class="section-right">
+                <div class="section-titre">
+                    <div class="icone-container"><i class="fa fa-user"></i></div>
+                    <h2>À PROPOS</h2>
+                </div>
+                <p class="intro-text">
+                    Diplômée en informatique de gestion, je possède une double compétence en développement logiciel et
+                    en compréhension des besoins métiers.
+                    Grâce à mon expérience en développement (Spring Boot, Flutter, Angular), je suis capable de
+                    comprendre, concevoir et expliquer des solutions techniques de manière claire et adaptée aux
+                    utilisateurs.
+
+                    Curieuse, déterminée et orientée résultats, je souhaite évoluer dans un rôle technico-commercial
+                    afin de contribuer à la promotion de solutions digitales à forte valeur ajoutée.
+                </p>
+            </div>
+
+            <div class="section-right">
+                <div class="section-titre">
+                    <div class="icone-container"><i class="fa fa-briefcase"></i></div>
+                    <h2>EXPÉRIENCE PROFESSIONNELLE</h2>
+                </div>
+                <div class="experience-item">
+                    <div class="exp-header">
+                        <h3>Stagiaire Développeuse Fullstack & Mobile</h3>
+                        <span class="company-badge">Orange Digital Center</span>
+                    </div>
+                    <p class="date-exp">Février 2025 – Novembre 2025 | Bamako</p>
+
+                    <div class="project-box">
+                        <p class="project-title"><strong>Projet : HéritageNumérique</strong> (Réalisé en binôme)</p>
+                        <p class="exp-desc">
+                            Conception d'une application de préservation de la culture malienne et de sauvegarde du
+                            patrimoine familial.
+                        </p>
+                        <ul class="task-list">
+                            <li>Développement d’une application (Spring Boot, Flutter, Angular)</li>
+                            <li>Analyse des besoins utilisateurs et proposition de solutions adaptées</li>
+                            <li>Présentation des fonctionnalités à des utilisateurs (vulgarisation technique)</li>
+                            <li>Collaboration avec l’équipe pour améliorer l’expérience utilisateur</li>
+                            <li>Conception UI/UX avec Figma</li>
+                            <li>Travail en méthode Agile/Scrum</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-right">
+                <div class="section-titre">
+                    <div class="icone-container"><i class="fa fa-laptop-code"></i></div>
+                    <h2>COMPÉTENCES TECHNIQUES</h2>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-col">
+                        <div class="skill-box">
+                            <span class="label">Figma / UI Design</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-box">
+                            <span class="label">Angular</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 75%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-box">
+                            <span class="label">Spring Boot (Backend)</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 65%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-col">
+                        <div class="skill-box">
+                            <span class="label">Flutter / Dart (Mobile)</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 80%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-box">
+                            <span class="label">HTML5 / CSS3</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-box">
+                            <span class="label">JavaScript / TypeScript</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 70%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-right">
+                <div class="section-titre">
+                    <div class="icone-container"><i class="fa fa-chart-line"></i></div>
+                    <h2>COMPÉTENCES COMMERCIALES</h2>
+                </div>
+                <div class="tags">
+                    <span class="tag">Analyse des besoins clients</span>
+                    <span class="tag">Présentation de solutions techniques</span>
+                    <span class="tag">Communication & vulgarisation</span>
+                </div>
+            </div>
+            <div class="section-right">
+                <div class="section-titre">
+                    <div class="icone-container"><i class="fa fa-tools"></i></div>
+                    <h2>OUTILS & MÉTHODOLOGIES</h2>
+                </div>
+                <div class="tags">
+                    <span class="tag">Méthodologie Agile / Scrum</span>
+                    <span class="tag">UML / Draw.io</span>
+                    <span class="tag">Canva</span>
+                    <span class="tag">PowerPoint, Excel</span>
+                    <span class="tag">Git / GitHub</span>
+                    <span class="tag">API REST</span>
+                    <span class="tag">Trello</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="color-picker-container">
+        <label for="color">Couleur du Thème : </label>
+        <input id="color" name="color" type="color" value="#ff7900">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
